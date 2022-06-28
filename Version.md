@@ -2,6 +2,8 @@
 
 You can get the version number by doing the following:
 
+### Prior to v1.3
+
 ```python
 
 from inspyre_toolbox.version import VERSION
