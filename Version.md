@@ -2,7 +2,7 @@
 
 You can get the version number by doing the following:
 
-### Prior to v1.3
+### Version < v1.3
 
 ```python
 
@@ -14,7 +14,7 @@ VERSION.full
 
 ```
 
-### In v1.3+
+### Version > v1.3
 
 ```python
 
