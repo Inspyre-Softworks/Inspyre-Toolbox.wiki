@@ -22,7 +22,7 @@ from inspyre_toolbox.version import FULL as V_FULL
 
 V_FULL
 
-# [OUT] '1.2.4a1' 
+# [OUT] '1.3a1' 
 
 ```
 
