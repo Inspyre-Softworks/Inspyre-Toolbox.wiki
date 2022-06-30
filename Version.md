@@ -1,3 +1,5 @@
+> :notebook_with_decorative_cover: **Note**<br><br> Looking for [exceptions related to the version module](https://github.com/tayjaybabee/Inspyre-Toolbox/wiki/Exceptions#version)?
+
 ## Getting Version
 
 You can get the version number by doing the following:
