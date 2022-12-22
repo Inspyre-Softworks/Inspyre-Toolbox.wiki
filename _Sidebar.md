@@ -2,6 +2,9 @@
 
 ### -dev4
 
-**New**
-
-  *  [.UnitConverter](https://github.com/tayjaybabee/Inspyre-Toolbox/wiki/.conversions.bytes.UnitConverter)
+**New Modules**
+  
+  * **conversions**
+    * **bytes**
+        *  [.UnitConverter](https://github.com/tayjaybabee/Inspyre-Toolbox/wiki/.conversions.bytes.UnitConverter) (Class)
+        *  [.BYTE_UNITS](https://github.com/tayjaybabee/Inspyre-Toolbox/wiki/.conversions.bytes.BYTE_UNITS) (Dictionary)
