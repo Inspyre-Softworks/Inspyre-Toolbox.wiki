@@ -8,3 +8,4 @@
     * **bytes**
         *  [.UnitConverter](https://github.com/tayjaybabee/Inspyre-Toolbox/wiki/.conversions.bytes.UnitConverter) (Class)
         *  [.BYTE_UNITS](https://github.com/tayjaybabee/Inspyre-Toolbox/wiki/.conversions.bytes.BYTE_UNITS) (Dictionary)
+        *  [.get_byte_unit()](https://github.com/tayjaybabee/Inspyre-Toolbox/wiki/.conversions.bytes.get_byte_unit) (Function)
