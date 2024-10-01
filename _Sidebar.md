@@ -1,3 +1,7 @@
+## [ver_man](https://github.com/tayjaybabee/Inspyre-Toolbox/wiki/.ver_man)
+* [.classes](https://github.com/tayjaybabee/Inspyre-Toolbox/wiki/.ver_man.classes)
+  - [:VersionParser](https://github.com/tayjaybabee/Inspyre-Toolbox/wiki/.ver_man.classes:VersionParser)
+
 ## 1.3
 
 ### -dev4
